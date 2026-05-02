@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Deepika's full stack development and AI portfolio."
+    />
+    <title>Deepika | Full Stack & AI Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Deepika home">
+          <span class="brand-mark">D</span>
+          <span>Deepika</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open menu">
+          <i data-lucide="menu"></i>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">B.Tech CSE (AI & ML) Student</p>
+          <h1 id="hero-title">Full Stack Developer with an AI mindset.</h1>
+          <p class="hero-copy">
+            Motivated and enthusiastic learner building clean web experiences
+            with Python, Java, Angular, Django, SQL, and modern frontend tools.
+          </p>
+          <div class="hero-actions" aria-label="Portfolio actions">
+            <a class="btn primary" href="#projects">
+              <i data-lucide="sparkles"></i>
+              View Work
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-panel" aria-label="Deepika profile">
+          <div class="profile-frame">
+            <img
+              class="profile-photo"
+              src="assets/profile.jpg"
+              alt="Deepika"
+              data-profile-photo
+            />
+            <div class="profile-fallback" data-profile-fallback>
+              <span>Deepika</span>
+            </div>
+          </div>
+          <div class="status-card">
+            <span class="status-dot"></span>
+            <span>G Deepika</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Curious builder, quick learner, steady teammate.</h2>
+        </div>
+        <p class="about-text">
+          I am a B.Tech Computer Science student specializing in Artificial
+          Intelligence and Machine Learning, with strong interest in full stack
+          development. I enjoy turning ideas into practical web applications,
+          learning new technologies, creating content, and working with teams
+          that value clear communication and continuous improvement.
+        </p>
+      </section>
+
+      <section class="section stats-section" aria-label="Highlights">
+        <div class="stat">
+          <span>AI & ML</span>
+          <strong>Specialization</strong>
+        </div>
+        <div class="stat">
+          <span>Full Stack</span>
+          <strong>Development Focus</strong>
+        </div>
+        <div class="stat">
+          <span>Git + Linux</span>
+          <strong>Tooling</strong>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">Technologies I work with</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <i data-lucide="code-2"></i>
+            <h3>Frontend</h3>
+            <p>HTML, CSS, JavaScript, Angular, responsive UI design</p>
+          </article>
+          <article class="skill-card">
+            <i data-lucide="server"></i>
+            <h3>Backend</h3>
+            <p>Python, Django, Java OOP concepts, SQL, API basics</p>
+          </article>
+          <article class="skill-card">
+            <i data-lucide="brain-circuit"></i>
+            <h3>AI & ML</h3>
+            <p>Machine learning fundamentals, problem solving, data thinking</p>
+          </article>
+          <article class="skill-card">
+            <i data-lucide="terminal"></i>
+            <h3>Tools</h3>
+            <p>Git, GitHub, Linux, debugging, teamwork workflows</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Projects</p>
+          <h2 id="projects-title">Portfolio-ready project ideas</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card accent-teal">
+            <div class="project-icon"><i data-lucide="bot"></i></div>
+            <h3>AI Student Assistant</h3>
+            <p>
+              A smart study helper concept using Python and AI logic to answer
+              academic questions and organize learning resources.
+            </p>
+            <span>Python · AI · Web UI</span>
+          </article>
+          <article class="project-card accent-coral">
+            <div class="project-icon"><i data-lucide="layout-dashboard"></i></div>
+            <h3>Developer Portfolio</h3>
+            <p>
+              A responsive portfolio built for GitHub Pages with profile
+              highlights, skills, projects, and a professional contact section.
+            </p>
+            <span>HTML · CSS · JavaScript</span>
+          </article>
+          <article class="project-card accent-yellow">
+            <div class="project-icon"><i data-lucide="database"></i></div>
+            <h3>Django Data App</h3>
+            <p>
+              A full stack application idea with Django, SQL, forms, dashboard
+              views, and clean database-backed user workflows.
+            </p>
+            <span>Django · SQL · Python</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section education-section" aria-labelledby="education-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Education</p>
+          <h2 id="education-title">Academic details</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="education-card main-education">
+            <div class="education-icon">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+            <div>
+              <h3>B.Tech Computer Science Engineering</h3>
+              <p class="education-meta">
+                Specialization: Artificial Intelligence & Machine Learning
+              </p>
+              <dl class="academic-list">
+                <div>
+                  <dt>College</dt>
+                  <dd>Sri Venkateswara College Of Engineering And Technology (SVCET), Chittoor</dd>
+                </div>
+                <div>
+                  <dt>Duration</dt>
+                  <dd>2023 - 2027</dd>
+                </div>
+                <div>
+                  <dt>Current Status</dt>
+                  <dd>Undergraduate student</dd>
+                </div>
+                <div>
+                  <dt>Academic Focus</dt>
+                  <dd>Full stack development, programming, databases, AI & ML</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="education-card">
+            <h3>Core Subjects</h3>
+            <ul class="detail-list">
+              <li>Object-Oriented Programming using Java</li>
+              <li>Python programming and problem solving</li>
+              <li>Database management and SQL</li>
+              <li>Artificial Intelligence and Machine Learning basics</li>
+              <li>Web technologies and full stack development</li>
+            </ul>
+          </article>
+
+          <article class="education-card">
+            <h3>Academic Strengths</h3>
+            <ul class="detail-list">
+              <li>Quick learner with interest in new technologies</li>
+              <li>Good teamwork and communication skills</li>
+              <li>Strong interest in practical project building</li>
+              <li>Comfortable with Git, GitHub, and Linux basics</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s build something useful.</h2>
+          <p>
+            Reach me by email for internships, beginner-friendly full stack
+            projects, AI experiments, and collaboration opportunities.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:golladeepikayadav816@gmail.com">
+            <i data-lucide="mail"></i>
+            Email
+          </a>
+          <a class="btn secondary" href="https://github.com/G-Deepika-Yadav">
+            <i data-lucide="github"></i>
+            GitHub
+          </a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/deepika-yadav-golla-9227572a6">
+            <i data-lucide="linkedin"></i>
+            LinkedIn
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span data-year></span> Deepika. Built with care for GitHub Pages.</p>
+      <a href="#top" aria-label="Back to top">
+        <i data-lucide="arrow-up"></i>
+      </a>
+    </footer>
+  </body>
+</html>
